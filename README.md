@@ -1,6 +1,6 @@
 # DeeDogDevelopment website
 
-The public site at https://jmurff.github.io/, served by GitHub Pages from this repository's `main` branch. Pushing to `main` publishes it; Pages can take a few minutes to update.
+The public site at https://www.deedogdevelopment.com/ (custom domain set by `CNAME`), served by GitHub Pages from this repository's `main` branch. Pushing to `main` publishes it; Pages can take a few minutes to update.
 
 | Path | What's there |
 | --- | --- |
