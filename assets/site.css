@@ -150,6 +150,8 @@ footer ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; list-style: none; pa
 footer li { margin: 0; }
 footer li a { display: inline-block; padding: .4rem 0; }
 footer p { margin: 0; }
+footer .launch-badge { margin-top: 1rem; }
+footer .launch-badge img { display: block; max-width: 100%; height: auto; }
 .made-by { display: flex; align-items: flex-end; gap: 1rem; margin-top: 2.5rem; }
 .made-by > a { flex: none; }
 .made-by img { display: block; width: 6rem; height: auto; }
