@@ -5,7 +5,7 @@ The public site at https://www.deedogdevelopment.com/ (custom domain set by `CNA
 | Path | What's there |
 | --- | --- |
 | `index.html` | The DeeDogDevelopment home page, listing every app. |
-| `<app>/index.html` | Each app's page: `game-closet`, `scorekeeper`, `tallyup-golf`, `rivalry`, `oven-time`, `yesterday`, `forks`. |
+| `<app>/index.html` | Each app's page: `fork-and-oven`, `game-closet`, `scorekeeper`, `tallyup-golf`, `arcade-targets`, `switchback`, `rivalry`, `oven-time`, `yesterday`, `forks`. |
 | `game-closet/privacy.html`, `game-closet/support.html` | The privacy policy and support pages App Store Connect links to. Keep these URLs. |
 | `tallyup-golf/privacy.html`, `tallyup-golf/support.html` | TallyUp Golf's privacy policy and support pages, linked from App Store Connect and the app's Settings. Keep these URLs. |
 | `deedog/index.html` | DeeDog Outfits: the dressed DeeDog logo for each app, linked from the About page and from the DeeDog on each app page. |

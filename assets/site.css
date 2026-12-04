@@ -102,6 +102,7 @@ img { display: block; max-width: 100%; height: auto; }
 .soon-head h3 a:focus-visible { outline: none; }
 .soon-head h3 a:focus-visible::after { outline: 3px solid var(--link); outline-offset: 2px; }
 .maybe { display: inline-block; padding: .1rem .6rem; border: 1px dashed var(--muted); border-radius: 99rem; color: var(--muted); font-size: .85rem; font-weight: 600; }
+.maybe.coming { border-style: solid; border-color: var(--link); color: var(--link); }
 .soon-card > p { margin: .9rem 0 1rem; }
 
 .app-head { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; padding-block: 2.5rem 1rem; }
