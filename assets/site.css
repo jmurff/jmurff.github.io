@@ -102,6 +102,20 @@ img { display: block; max-width: 100%; height: auto; }
 .soon-head h3 a:focus-visible { outline: none; }
 .soon-head h3 a:focus-visible::after { outline: 3px solid var(--link); outline-offset: 2px; }
 .maybe { display: inline-block; padding: .1rem .6rem; border: 1px dashed var(--muted); border-radius: 99rem; color: var(--muted); font-size: .85rem; font-weight: 600; }
+/* Art galleries on the coming-soon pages: scene cards with captions, and character sprites on a dark tile. */
+.art-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1rem; list-style: none; padding: 0; margin: 1rem 0 0; }
+.art-grid figure { margin: 0; }
+.art-grid img { width: 100%; height: auto; border-radius: .9rem; box-shadow: 0 0 0 1px var(--rule), var(--shadow); }
+.art-grid figcaption { margin-top: .45rem; font-size: .9rem; color: var(--muted); }
+.art-grid figcaption strong { display: block; color: var(--text, inherit); font-size: 1rem; }
+.art-grid.wide { grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); }
+.sprite-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: .75rem; list-style: none; padding: 0; margin: 1rem 0 0; }
+.sprite-grid figure { margin: 0; padding: .6rem; border-radius: .9rem; background: #1e1d2a; text-align: center; }
+.sprite-grid img { width: 100%; height: 7.5rem; object-fit: contain; }
+.sprite-grid figcaption { margin-top: .3rem; color: #f2eef8; font-size: .85rem; font-weight: 600; }
+.keyart { display: block; width: 100%; height: auto; margin: 1.5rem 0 0; border-radius: 1.1rem; box-shadow: var(--shadow); }
+.featured-wide { flex: 1 1 22rem; max-width: 30rem; margin: 0; }
+.featured-wide img { width: 100%; height: auto; border-radius: .9rem; box-shadow: 0 0 0 1px var(--rule), var(--shadow); }
 .maybe.coming { border-style: solid; border-color: var(--link); color: var(--link); }
 .soon-card > p { margin: .9rem 0 1rem; }
 
