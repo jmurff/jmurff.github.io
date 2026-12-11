@@ -183,3 +183,6 @@ footer .launch-badge img { display: block; max-width: 100%; height: auto; }
 /* Outfit art with 12 extra points to the left of the 96-point logo, so the logo matches the others in size and place. */
 .outfit-stage img.reach-left { width: 11.25rem; margin-left: -1.25rem; }
 .made-by img.reach-left { width: 6.75rem; margin-left: -.75rem; }
+/* Grid&Ink's nonogram board has clue gutters around the logo, so it is drawn larger to keep the logo the same size. */
+.outfit-stage img.board { width: 13.5rem; }
+.made-by img.board { width: 8rem; }
