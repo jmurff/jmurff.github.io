@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.deedogdevelopment.com/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://www.deedogdevelopment.com/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.deedogdevelopment.com/pocket-arcade/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.deedogdevelopment.com/pocket-arcade/support.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.deedogdevelopment.com/pocket-arcade/privacy.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/about/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/about/art/arcade-targets/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/about/art/switchback/</loc><lastmod>2026-12-19</lastmod></url>
@@ -19,7 +22,6 @@
   <url><loc>https://www.deedogdevelopment.com/grid-and-ink/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/grid-and-ink/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/grid-and-ink/support.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://www.deedogdevelopment.com/rivalry/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/scorekeeper/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/scorekeeper/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/scorekeeper/support.html</loc><lastmod>2026-12-10</lastmod></url>
@@ -32,5 +34,4 @@
   <url><loc>https://www.deedogdevelopment.com/tallyup-golf/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/tallyup-golf/support.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://www.deedogdevelopment.com/tallyup-golf/whats-new.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://www.deedogdevelopment.com/yesterday/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
