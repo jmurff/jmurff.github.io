@@ -14,7 +14,7 @@ The public site at https://www.deedogdevelopment.com/ (custom domain set by `CNA
 | `about/index.html` | About Jim Murff, with the résumé PDF beside it. |
 | `about/art/<game>/index.html` | Art books for Arcade Targets and Switchback, linked from the About page: released art only, built by `~/claude-remote/art-books/build.py public` from the App Store release tags. |
 | `deedog/index.html` | DeeDog Outfits: the dressed DeeDog logo for each app, linked from the About page and from the DeeDog on every app page except Pocket Arcade. |
-| `oven-time/index.html`, `forks/index.html` | Early pages for the two ideas that became Fork&Oven. Nothing links to them and they aren't in the sitemap. |
+| `oven-time/index.html`, `forks/index.html` | Redirects to the Fork&Oven page, for old links to the two ideas that became it. They aren't in the sitemap. |
 
 ## Other files
 
