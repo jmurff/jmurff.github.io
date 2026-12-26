@@ -13,7 +13,7 @@ The public site at https://www.deedogdevelopment.com/ (custom domain set by `CNA
 | `tallyup-golf/feeds.json` | Not a page: TallyUp Golf reads it to find its course cache. Keep the URL and the format. |
 | `about/index.html` | About Jim Murff, with the résumé PDF beside it. |
 | `about/art/<game>/index.html` | Art books for Arcade Targets and Switchback, linked from the About page: released art only, built by `~/claude-remote/art-books/build.py public` from the App Store release tags. |
-| `deedog/index.html` | DeeDog Outfits: the dressed DeeDog logo for each app, linked from the About page and from the DeeDog on every app page except Pocket Arcade. |
+| `deedog/index.html` | DeeDog Outfits: the dressed DeeDog logo for each app, linked from the About page and from the DeeDog on every app page. |
 | `oven-time/index.html`, `forks/index.html` | Redirects to the Fork&Oven page, for old links to the two ideas that became it. They aren't in the sitemap. |
 
 ## Other files
