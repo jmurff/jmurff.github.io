@@ -7,7 +7,7 @@ The public site at https://www.deedogdevelopment.com/ (custom domain set by `CNA
 | Path | What's there |
 | --- | --- |
 | `index.html` | The home page, listing every current app. |
-| `<app>/index.html` | Each app's page: `arcade-targets`, `fork-and-oven`, `game-closet`, `grid-and-ink`, `pocket-arcade`, `scorekeeper`, `switchback`, `tallyup-golf`. |
+| `<app>/index.html` | Each app's page: `arcade-targets`, `fork-and-oven`, `game-closet`, `grid-and-ink`, `little-tracks`, `pocket-arcade`, `scorekeeper`, `switchback`, `tallyup-golf`. |
 | `<app>/privacy.html`, `<app>/support.html` | Every app's privacy policy and support pages. App Store Connect and the apps link to them, so keep these URLs. |
 | `<app>/whats-new.html` | Version history for `fork-and-oven`, `game-closet`, `scorekeeper`, `switchback` and `tallyup-golf`. The apps link to these too, so keep the URLs. |
 | `tallyup-golf/feeds.json` | Not a page: TallyUp Golf reads it to find its course cache. Keep the URL and the format. |
