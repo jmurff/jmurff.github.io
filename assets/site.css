@@ -206,6 +206,9 @@ img.game-night-host, img.inker, img.official-scorer { background: url("game-clos
 .pocket-tag { font-weight: 750; color: #66f7ea; margin: 0; }
 .pocket-cta { display: inline-block; margin-top: .8rem; padding: .7rem 1.1rem; background: #ffdb7e; color: #24162b; font-weight: 700; border-radius: 2rem; text-decoration: none; }
 .pocket-cta:hover { background: #fff1ba; }
+.pocket-feature .actions { margin-top: .8rem; }
+.pocket-feature .actions .pocket-cta { margin-top: 0; }
+.pocket-more { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; color: inherit; }
 .pocket-pair { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; align-items: center; }
 .pocket-pair img { width: 100%; border-radius: 8%; box-shadow: 0 0 0 2px #77809c, 0 .65rem 1.4rem #0009; }
 .pocket-pair img:first-child { transform: rotate(-5deg) translateY(-5%); }
