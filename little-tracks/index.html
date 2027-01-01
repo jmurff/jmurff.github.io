@@ -17,8 +17,11 @@
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="canonical" href="https://www.deedogdevelopment.com/little-tracks/">
 <style>
+  #version-1-5-0 .art-grid { grid-template-columns: 460fr 750fr 1421fr; }
   #quiet-ride .art-grid { grid-template-columns: 528fr 1092fr 516fr; }
   @media (max-width: 41rem) {
+    #version-1-5-0 .art-grid { grid-template-columns: 460fr 750fr; }
+    #version-1-5-0 .art-grid li:last-child { grid-column: 1 / -1; }
     #quiet-ride .art-grid { grid-template-columns: 528fr 516fr; }
     #quiet-ride .cover { grid-column: 1 / -1; grid-row: 1; }
   }
@@ -40,6 +43,17 @@
     </div>
     <img src="../assets/little-tracks/viaduct.webp" width="1200" height="800" alt="A steam locomotive pulls red coaches across a stone viaduct beside a mountain village">
   </section>
+  <section id="version-1-5-0" aria-labelledby="whats-new">
+    <h2 id="whats-new">Coming in 1.5.0 · A closer look at Watch</h2>
+    <p>Follow one of five trains through a tunnel in Alder Valley or over a snowy bridge in Frost Pass. All six Watch landscapes have new terrain and winding routes. Hold the viewfinder to pick a spot, then watch the crossing gates lower, the mill wheel turn or a steamer cross Copper Lake.</p>
+    <ul class="art-grid" aria-label="Preview of Watch in Little Tracks 1.5.0">
+      <li><a href="../assets/little-tracks/watch-15-alder-valley.webp"><img src="../assets/little-tracks/watch-15-alder-valley.webp" alt="A mail train emerges from an Alder Valley tunnel below the figure-eight railway" width="660" height="1434" loading="lazy"></a></li>
+      <li><a href="../assets/little-tracks/watch-15-copper-lake.webp"><img src="../assets/little-tracks/watch-15-copper-lake.webp" alt="Copper Lake’s shoreline, lighthouse and winding tracks through the autumn woods" width="1032" height="1376" loading="lazy"></a></li>
+      <li><a href="../assets/little-tracks/watch-15-frost-pass.webp"><img src="../assets/little-tracks/watch-15-frost-pass.webp" alt="Frost Pass on iPhone Duo with the snowy railway on the left and a train on the bridge on the right" width="1427" height="1004" loading="lazy"></a></li>
+    </ul>
+    <p>Pick the weather for your trip. Snow keeps falling and autumn leaves drift past even when you pause the trains. Listen to Quiet Classics or Vivaldi’s Four Seasons, or add humpback whale calls to a Quiet Ride.</p>
+    <p>Version 1.0.1 is available now. The screenshots above preview version 1.5.0.</p>
+  </section>
   <h2 id="duo">On iPhone Duo</h2>
   <p>Follow the mail train on one half and keep the entire railroad in view on the other. Fold your Duo closed to watch the trains on the cover.</p>
   <ul class="shots mixed" tabindex="0" aria-label="Screenshots on iPhone Duo">
@@ -52,16 +66,7 @@
     <li><a href="../assets/little-tracks/duo-home.webp"><img src="../assets/little-tracks/duo-home.webp" alt="Little Tracks home screen across the open Duo" width="1365" height="960" loading="lazy"></a></li>
     <li><a href="../assets/little-tracks/quiet-ride-locked.jpg"><img src="../assets/little-tracks/quiet-ride-locked.webp" alt="The Quiet Ride Live Activity and its end time on the locked cover screen" width="516" height="750" loading="lazy"></a></li>
   </ul>
-  <section id="version-1-0-1" aria-labelledby="whats-new">
-    <h2 id="whats-new">What's new in 1.0.1</h2>
-    <p>Available on the App Store · Released <time datetime="2026-12-29">December 29, 2026</time></p>
-    <ul>
-      <li>Lay track across six landscapes, build your own railroad or dispatch trains through 48 shifts.</li>
-      <li>On <a href="#duo">iPhone Duo</a>, follow one train below the fold while keeping the whole railroad in view above it.</li>
-      <li>Fold your Duo closed for a <a href="#quiet-ride">Quiet Ride</a> on the cover screen, with the sound of wheels and a distant whistle.</li>
-    </ul>
-  </section>
-  <h2 id="play">Six landscapes, three ways to play</h2>
+  <h2 id="play"><span id="version-1-0-1">Six landscapes, three ways to play</span></h2>
   <ul class="art-grid">
     <li><figure><a href="../assets/little-tracks/watch.webp"><img src="../assets/little-tracks/watch.webp" width="703" height="1000" alt="Moonlit Vale above the fold with a close view of the mail train below"></a><figcaption><strong>Watch</strong>Follow the mail, milk or timber train. Stay in a favorite valley or take the Scenic Tour through all six landscapes.</figcaption></figure></li>
     <li><figure><a href="../assets/little-tracks/campaign.webp"><img src="../assets/little-tracks/campaign.webp" width="633" height="900" alt="Night Express, shift 39, with a bridge and three delivery deadlines"></a><figcaption><strong>Campaign</strong>Who gets the bridge first? Lay track, set the signal and dispatch the trains on time across 48 shifts.</figcaption></figure></li>
